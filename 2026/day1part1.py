@@ -13,7 +13,7 @@ def identify_IDs(filepath):
             if line.rstrip():
                 ID = int(line)
                 IDs[ID] = IDs.get(ID,0) + 1
-    IDs = sorted(IDs.items(), key=lambda x: x[-1], reverse=True)
+    IDs = sorted(IDs.items(), key=lambda x: x[1], reverse=True)
     for i in range(3):
         result *= IDs[i][0]
     return result
